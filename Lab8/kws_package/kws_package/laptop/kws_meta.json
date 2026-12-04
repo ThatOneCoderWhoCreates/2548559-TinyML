@@ -1,0 +1,24 @@
+{
+  "labels": [
+    "silence",
+    "unknown",
+    "on",
+    "off"
+  ],
+  "sample_rate": 16000,
+  "clip_samples": 16000,
+  "frame_len": 480,
+  "frame_step": 320,
+  "n_fft": 512,
+  "n_mels": 40,
+  "fmin": 20.0,
+  "fmax": 7600.0,
+  "n_frames": 49,
+  "feat_mean": -3.884539842605591,
+  "feat_std": 4.333626747131348,
+  "input_scale": 0.02109978161752224,
+  "input_zero_point": -19,
+  "float_test_accuracy": 0.9511,
+  "int8_test_accuracy": 0.9518,
+  "model_bytes": 43328
+}
