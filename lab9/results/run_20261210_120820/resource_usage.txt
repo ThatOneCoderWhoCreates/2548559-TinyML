@@ -1,0 +1,8 @@
+=== Visual Wake Words person detection (ESP32 + TensorFlow Lite Micro) ===
+Model loaded: 300568 bytes (293.5 KB), schema version 3
+Tensor arena: 102400 bytes allocated, 82680 bytes used (80.7 KB)
+Input tensor: 96 x 96 x 1 int8 (scale 0.007843, zero point -1)
+Output tensor: 2 classes int8 (scale 0.003906, zero point -128)
+Free heap after setup: 237684 bytes
+Sketch size in flash: 653072 bytes
+Person threshold: 0.50, LED on GPIO 2

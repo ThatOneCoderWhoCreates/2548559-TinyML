@@ -1,0 +1,13 @@
+scene,ground_truth
+"Person near (about 0.5 m, face and shoulders)",Person
+"Person at medium distance (about 1.5 m, upper body)",Person
+"Person far (about 3 m, full body)",Person
+Partial person (only half of the face or body in frame),Person
+Person in side view (profile),Person
+Person in low light (room lights off),Person
+Two people in view,Person
+"Empty scene (room background, nobody in view)",No person
+Empty scene in low light,No person
+Photo of a person on a phone screen (no real person in view),No person
+Chair with a jacket on it (person-like object),No person
+Empty scene with a cluttered background,No person
